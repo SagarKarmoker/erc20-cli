@@ -11,9 +11,38 @@ A command-line tool for interacting with ERC20 tokens on multiple blockchain net
 
 ## Installation
 
+### Option 1: Build from source
+
 ```bash
 go build -o erc20-cli .
 ```
+
+### Option 2: Build for multiple platforms
+
+Use the included build script to create binaries for multiple platforms:
+
+```bash
+./build.sh 1.0.0
+```
+
+This will create binaries in the `build/` directory for:
+- Linux (amd64, arm64)
+- macOS (amd64, arm64)
+- Windows (amd64)
+
+### Option 3: Download pre-built binaries
+
+Download the appropriate binary for your platform from the [Releases](https://github.com/SagarKarmoker/erc20-cli/releases) page.
+
+**Note:** The binary you build will only work on the same operating system and architecture it was built for. For example:
+- A Linux binary won't work on macOS or Windows
+- A 64-bit binary won't work on 32-bit systems
+- An ARM binary won't work on x86 systems
+
+To share the binary with others, either:
+1. Build it for their specific platform
+2. Share the source code and let them build it
+3. Use the build script to create binaries for all platforms
 
 ## Usage
 
